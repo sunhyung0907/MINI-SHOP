@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Mini Shop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="container">
+
+    <h1>Mini Shop</h1>
+
+    <!-- 로그인 -->
+    <div class="login-box">
+      <h2>Login</h2>
+
+      <input type="email" id="email" placeholder="이메일">
+
+      <input type="password" id="password" placeholder="비밀번호">
+
+      <button id="login-btn">로그인</button>
+    </div>
+
+    <hr>
+
+    <!-- 상품 목록 -->
+    <div class="product-list">
+
+      <h2>상품 목록</h2>
+
+      <div class="product">
+        <p>운동화 - 30000원</p>
+        <button class="add-cart-btn"
+          data-name="운동화"
+          data-price="30000">
+          장바구니 추가
+        </button>
+      </div>
+
+      <div class="product">
+        <p>티셔츠 - 20000원</p>
+        <button class="add-cart-btn"
+          data-name="티셔츠"
+          data-price="20000">
+          장바구니 추가
+        </button>
+      </div>
+
+      <div class="product">
+        <p>모자 - 15000원</p>
+        <button class="add-cart-btn"
+          data-name="모자"
+          data-price="15000">
+          장바구니 추가
+        </button>
+      </div>
+
+    </div>
+
+    <hr>
+
+    <!-- 장바구니 -->
+    <div class="cart">
+
+      <h2>장바구니</h2>
+
+      <ul id="cart-list"></ul>
+
+      <h3 id="total-price">
+        총 금액: 0원
+      </h3>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
